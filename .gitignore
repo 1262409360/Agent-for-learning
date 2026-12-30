@@ -1,0 +1,21 @@
+# Python
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.log
+
+# 本地数据库与环境变量
+local.db
+.env
+.env.*
+
+# FastAPI Cloud 本地链接
+.fastapicloud/
+
+# 编辑器 / 工具
+.agents/
+.screenshots/
+.idea/
+.vscode/
+.DS_Store

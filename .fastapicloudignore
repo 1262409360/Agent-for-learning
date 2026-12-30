@@ -1,0 +1,10 @@
+.venv/
+.uv-cache/
+__pycache__/
+.idea/
+.agents/
+.screenshots/
+.git/
+.fastapicloud/
+local.db
+*.log

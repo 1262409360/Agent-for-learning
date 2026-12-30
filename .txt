@@ -1,0 +1,115 @@
+💡 学习建议
+入门阶段第1-2周
+先学习 Hello-Agents 建立 Agent 开发基础
+https://datawhalechina.github.io/hello-agents/
+用 Coze/Dify 低代码平台快速搭建「智能旅行助手」，再尝试自研轻量 Agent 框架（如任务调度 + 工具调用）。
+搭建「赛博小镇」多智能体系统（模拟居民互动，涉及 Agent 协作与记忆机制）。
+
+进阶阶段第3-6周
+Python 与工程基础：
+推荐：FastAPI/Flask（API 开发）、Docker（环境封装）、Git（版本控制），掌握「代码可复用性」。
+LLM 应用入门：
+推荐：AI-Guide-and-Demos-zh_CN（Hoper-J）：从 OpenAI API 调用→ 本地部署（Llama 3/Qwen3）
+→ 基础微调，提供 Colab 在线环境，零基础可上手。 
+动手学大模型（Lordog/dive-into-llms）：上交大开源教程，含 GUI Agent、数学推理等实战，适合快速练手。
+
+深入 All-in-RAG 学习 RAG 系统搭建
+https://github.com/datawhalechina/all-in-rag
+开发岗重点：数据加载→文本分块→Milvus 部署→检索接口开发，完成「智能美食推荐 RAG 系统」（300 + 食谱匹配）。
+开发岗能独立搭建生产级 RAG 问答系统。
+
+使用 LLaMA-Factory 进行 Function Call 微调（可选）
+https://github.com/unslothai/unsloth         快速
+https://github.com/hiyouga/LLaMA-Factory     全面
+用 LLaMA-Factory Web UI 完成 LoRA 微调，适配特定场景（如客服问答）。
+
+用 Easy-Dataset 处理数据
+https://github.com/ConardLi/easy-dataset
+自动处理 PDF/Markdown 文档，生成带 CoT 的问答数据，导出 Alpaca 格式直接对接微调框架，告别手动标注。
+开发岗能基于开源数据快速适配模型。
+
+理解模型原理 llm工作机制
+https://github.com/karpathy/nanoGPT
+
+实战阶段第7-8周
+参考 AgentGuide 完成项目
+https://github.com/adongwanai/AgentGuide
+构建完整的生产级系统-准备面试和简历-开发岗：
+「旅行规划 Multi-Agent」（技术点：Dify 低代码 + Milvus 向量库 + Docker 部署）、
+「企业知识库 RAG 系统」（技术点：混合检索 + 权限控制）。
+每个项目标注「技术栈 + 解决问题 + 量化指标」（如「检索准确率提升 25%」「部署成本降低 40%」）。
+实战项目落地：将 RAG+Agent 系统部署到云服务器（如阿里云 ECS），提供公开 Demo 链接。
+
+阶段 5：面试冲刺
+高频考点突击：
+开发岗：LLM 部署方案（vLLM/Ollama）、向量数据库选型（Milvus vs Pinecone）、
+系统高可用设计（缓存 / 降级）。
+模拟面试：
+用 AgentGuide 的「面试题库」自测，重点准备「项目复盘」
+（如「你在 RAG 系统中遇到的最大问题是什么？如何解决？」）。
+谈薪与 HR 攻略：
+参考 AgentGuide 的「谈薪技巧」，明确行业薪资范围，突出项目价值（
+如「搭建的 RAG 系统为公司节省 50 万标注成本」）。
+产出：面试通过率提升 30%+，拿到目标 Offer。
+
+
+课程: 吴恩达: Generative AI for Everyone
+https://www.deeplearning.ai/courses/generative-ai-for-everyone/
+课程: 微软: Generative AI for Beginners
+https://github.com/microsoft/generative-ai-for-beginners
+课程: HuggingFace NLP Course
+https://huggingface.co/learn/nlp-course/chapter1/1
+教程: 《动手学大模型应用开发》 - Datawhale开源教程
+https://datawhalechina.github.io/llm-universe/#/
+文档: LangChain 官方 Quickstart - 当前 Agent API 入门；按页面要求安装 Python 与 provider 包
+https://docs.langchain.com/oss/python/langchain/quickstart
+教程: 《开源大模型食用指南》 - 快速微调与部署教程
+https://github.com/datawhalechina/self-llm
+教程: 《AI-Guide-and-Demos》 - API到本地部署微调指南
+https://github.com/Hoper-J/AI-Guide-and-Demos-zh_CN
+书籍: 《Build a Large Language Model (From Scratch)》
+https://github.com/rasbt/LLMs-from-scratch
+
+
+
+🛠️ 推荐技术栈组合
+RAG 系统项目
+后端: FastAPI + LangChain + Milvus/Chroma
+数据处理: Easy-Dataset
+监控: LangSmith + Prometheus + Grafana
+部署: Docker + Docker Compose
+
+Multi-Agent 项目
+框架: CrewAI / AutoGen / LangGraph
+工具: LangChain Tools + Custom Tools
+工作流: State Machine + Task Queue
+监控: LangSmith + 自定义日志
+
+开发岗：基础（Python / 数据库）
+→ LLM 部署（API / 本地）→ RAG 全流程
+→ Agent 框架（Dify/Coze）→ 系统集成→ 项目上线。
+
+上下文工程开发工程师 
+技术方向：
+RAG 系统    企业知识库、智能客服、文档解析
+Agent 应用  RPA 自动化、研究助手、工作流 Agent
+多模态系统   图文检索、OCR pipeline、视觉问答
+
+Layer 1：后端与系统功底（基础能力）
+
+大型分布式、高并发、高性能系统设计
+云原生 PaaS 平台、Kubernetes 架构理解
+价值：Agent 系统本质是复杂分布式服务
+Layer 2：Agent 核心技术（重点能力）
+
+混合 Agent 架构（单 Agent vs Multi-Agent）
+上下文工程（动态打包、向量索引、信息检索）
+工具编排（Tool 设计、Function Calling）
+记忆与个性化（Memory 设计、Mem0、Zep）
+任务规划（Orchestration、Workflow）
+评估体系（如何证明 Agent 比人工更好？）
+Layer 3：模型理解（加分项）
+
+主流模型长短板（GPT-4/Claude/Llama 选择）
+微调能力（Function Call 微调、垂直领域适配）
+强化学习基础（Agent RL、DPO）
